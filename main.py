@@ -41,3 +41,6 @@ def generate_content(
     return {
         "content": response.choices[0].message.content
     }
+@app.get("/")
+def home():
+    return {"message": "API is running"}
